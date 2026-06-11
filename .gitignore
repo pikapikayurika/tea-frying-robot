@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 环境
+.env
+*.env.local
+
+# 录制数据 (太大)
+recordings/
+*.mp4
+
+# 训练输出
+outputs/
+*.pth
+*.ckpt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
